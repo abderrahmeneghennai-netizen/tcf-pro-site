@@ -1,0 +1,19 @@
+TCF PRO — SITE VITRINE
+======================
+
+Contenu :
+- index.html : page d'accueil
+- style.css : mise en page responsive
+- downloads/TCF-Pro.apk : application Android Build 277
+
+Pour tester :
+1. Décompressez le ZIP.
+2. Ouvrez index.html dans un navigateur.
+3. Le bouton de téléchargement permet de récupérer l'APK depuis le site local.
+
+Pour publier le site :
+- Envoyez le contenu du dossier sur un hébergement web statique (par exemple GitHub Pages).
+- Conservez le dossier downloads et son fichier TCF-Pro.apk à côté de index.html.
+- Le bouton pointe vers downloads/TCF-Pro.apk.
+
+Note : le site est prêt à être publié, mais il n'est pas publié en ligne automatiquement.
